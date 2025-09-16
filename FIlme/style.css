@@ -1,0 +1,72 @@
+body {
+ background: url(veno.jpg) no-repeat;/* imagem de fundo sem repetir  */
+  background-size: cover; /* espaço ocupado na tela */
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #acabab;
+  color: #023033;
+}
+
+header{
+    background-color: rgb(131, 8, 8);
+    color: white;
+    padding: 30px 0;
+    text-align: center;
+}
+header h1{
+    margin: 0;
+}
+
+nav ul{
+    list-style: none;/* tira o sublinhado em baixo da palavra */
+    padding: 0;
+}
+nav ul a{
+    color: rgba(255, 255, 255, 0.727);
+    text-decoration: none;/* tira o sublinhado em baixo da palavra */
+}
+nav ul li{
+    display: inline; /* p ficar um do lado do outro */
+    margin: 0 10px;/* distancia entre as opcoes */
+}
+nav ul a:hover {
+    color: rgb(0, 0, 0);   /* cor do texto ao passar o mouse */
+    transition: 0.3s; /* animação suave */
+}
+
+.banner{
+    /* background: url(coruja.gif) no-repeat; */
+    background-size: cover;  /* o cover pega na tela toda (de uma lateral ate a outra) */
+    padding: 10 px 0;
+    text-align: center;
+    color: rgb(255, 255, 255);
+}
+.banner{    
+    font-size: 25px;
+}
+section{
+    padding: 27px;
+    margin: 0 10px;
+}
+
+.cartao{
+    border: 1px solid white;
+    border-radius: 10px;
+    padding: 40px;
+    margin-bottom:20px;/* margem entre ele e o final da sessao */
+    display: inline-block;  
+    width: 280px;
+    vertical-align: top;
+    background-color: rgba(213, 126, 126, 0.425);/* cor do fundo dentro da borda e transparencia */
+    box-shadow: 0 4px 8px rgba(255, 255, 255, 0.5);  /* fumaça */
+    transition: transform 0,3s ease,box-shadow 0,3s ease; /* transicao */
+}
+
+.cartao:hover{
+    transform: translateY(-10px);
+    box-shadow:  0 8px 16px rgba(0,0,0,0.3);
+}
+.cartao img{
+    width: 100%;
+    border-radius: 8px;
+}
